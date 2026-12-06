@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "com.contoh.namai.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "AnvilHandlerMixin",
+    "ItemStackMixin"
+  ],
+  "client": [
+    "client.AnvilScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

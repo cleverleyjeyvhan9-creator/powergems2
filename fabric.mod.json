@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "namai",
+  "version": "${version}",
+  "name": "Namai",
+  "description": "Rename item di anvil dengan warna kustom, nama kosong, dan pesan kill tanpa nama item.",
+  "authors": ["sp0xz"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.contoh.namai.NamaiMod"]
+  },
+  "mixins": ["namai.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
